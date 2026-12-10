@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Axal is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.axal.ai/
+Axal provides quick-turn printed circuit board (PCB) assembly services in San Francisco, offering rapid prototyping and low‑volume production. Customers can upload PCB designs, receive sourcing, assembly, inspection, and delivery, often within 48 hours for under ten boards. The company emphasizes fast turnaround, quality control, and integration with existing contract manufacturers for larger orders.
+
+**Areas:** Company · PCB · Assembly · Manufacturing · Rapid-Prototype
+
+## Axal on APIs.io
+
+Everything profiled for Axal is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/axal/](https://apis.io/providers/axal/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Axal Account API](https://apis.io/apis/axal/axal-account-api/) — Your company, emails, addresses and fab defaults.
+- [Axal Boards API](https://apis.io/apis/axal/axal-boards-api/) — Upload a design and get its DFM and BOM checks.
+- [Axal Orders API](https://apis.io/apis/axal/axal-orders-api/) — Order a quote. Binding; nothing is bought automatically.
+- [Axal Quotes API](https://apis.io/apis/axal/axal-quotes-api/) — Price a board at a quantity and build option.
+- [Axal Substitutions API](https://apis.io/apis/axal/axal-substitutions-api/) — Part substitutions Axal has approved for you.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Axal Agentic Access](https://apis.io/agentic-access/axal/axal-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AccountOut](https://apis.io/schemas/axal/axal-account-out/)
+- [BoardChecks](https://apis.io/schemas/axal/axal-board-checks/)
+- [BoardOut](https://apis.io/schemas/axal/axal-board-out/)
+- [Body_update_board_api_boards_patch](https://apis.io/schemas/axal/axal-body-update-board-api-boards-patch/)
+- [OrderOut](https://apis.io/schemas/axal/axal-order-out/)
+- [QuoteOut](https://apis.io/schemas/axal/axal-quote-out/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Axal Context](https://apis.io/jsonld/axal/axal-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Axal API Rules](https://apis.io/rules/axal/axal-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Axal Authentication](https://apis.io/security/axal/axal-authentication/)
+- [Axal Domain Security](https://apis.io/security/axal/axal-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.axal.ai/)
+- [Getting started](https://pcba.axal.ai/mcp-setup)
+- [API reference](https://pcba.axal.ai/llms.txt)
+
+## API Evangelist rating
+
+**Kin Score 40.0** — developing · rubric 0.34.0 · scored 2026-12-10
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 69.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 36.5 |
+| Access clarity | 0.0 |
+
+**Agent readiness 51.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/axal/](https://apis.io/providers/axal/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Axal: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/axal/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
